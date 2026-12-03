@@ -13,10 +13,10 @@ FileExtensions:
 - htm
 - html
 ProductCode: Falkon
-ReleaseDate: 2026-11-14
+ReleaseDate: 2026-11-27
 Installers:
 - Architecture: x64
-  InstallerUrl: https://cdn.kde.org/ci-builds/network/falkon/master/windows/falkon-master-2843-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: FBBEC1A7315DE5DF2B902D3A71151C9CE3889238A0C1BB346A15C0D5484A5DBE
+  InstallerUrl: https://cdn.kde.org/ci-builds/network/falkon/master/windows/falkon-master-2867-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: D37480B81CB392A882EE74D2E8B999EF15E3B12EB0EF8CA1C5F76F4E93F8DAC5
 ManifestType: installer
 ManifestVersion: 1.28.0
